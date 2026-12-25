@@ -1,0 +1,11 @@
+window.DD_CONFIG={
+  ownerEmail:"mdhasibirfanpro@gmail.com",
+  firebase:{
+    apiKey:"AIzaSyDR1D-kOqGwmnMC2vLaowKn5R2KYSv6kRE",
+    authDomain:"dropdeck-f34be.firebaseapp.com",
+    projectId:"dropdeck-f34be",
+    storageBucket:"dropdeck-f34be.firebasestorage.app",
+    messagingSenderId:"989105127468",
+    appId:"1:989105127468:web:ccc9da45f870cd55139189"
+  }
+};
